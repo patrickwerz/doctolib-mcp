@@ -1,0 +1,14 @@
+src/doctolib_mcp/session.py
+  h_37bd91732473d8 38,94-135,179,192,222,225,269,272,585,588,608,675,677,694-695
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "841b3d7646e4db767f2aea152b86b68a2e3e9045",
+  "prompts": {},
+  "humans": {
+    "h_37bd91732473d8": {
+      "author": "Patrick Werz <patrick.werz@showpad.com>"
+    }
+  }
+}
