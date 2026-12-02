@@ -1,0 +1,16 @@
+src/doctolib_mcp/client.py
+  h_37bd91732473d8 155-159,164
+tests/test_client_transport.py
+  h_37bd91732473d8 91-118
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "73d639ea2d4283923ea8756a5699c3a2bbf4f7ef",
+  "prompts": {},
+  "humans": {
+    "h_37bd91732473d8": {
+      "author": "Patrick Werz <patrick.werz@showpad.com>"
+    }
+  }
+}
